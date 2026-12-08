@@ -24,6 +24,30 @@
           "value": "柯西积系数若均为正，就能在收敛区间的正半轴部分判定广义图兰式为正。本问考察这一系数符号结论能否推广到任意正实数移位。"
         }
       },
+      "review": {
+        "boundary_cases": "Degree zero and the lower bound for μ are included. At a nonpositive integer t the reciprocal product has a zero factor. The paper allows finite support, so its literal strict inequality at every degree also includes coefficients that vanish structurally.",
+        "correspondence": {
+          "conclusion": "The coefficient of every natural degree of the defined Turánian is strictly positive.",
+          "correspondence": "The three Lean definitions give the source PF₂ condition, reciprocal product and finite Cauchy sum. The final universal proposition binds q, g, μ, α, β and m and preserves the strict sign.",
+          "definitions": "Section 2 gives doubly positive sequences and equation (6). Theorem 3 and equation (16) define the reciprocal q-gamma series and its generalized Turánian.",
+          "hypotheses": "A real base q in (0,1), a doubly positive sequence of reals on ℕ including index zero, arbitrary real shifts μ, α, β with α and β strictly positive and μ ≥ max(−β,−1), and every natural coefficient degree m.",
+          "reviewer": "site-review-i13WXWE45S1YBpyVDOFKrDGeE9WB8CS1ZiRpBI_7vPg",
+          "scope": "The source paragraph sets aside integrality of α and the α ≤ β + 1 restriction. For the universal coefficient statement, the latter bound may also be imposed up to exchanging α and β. The pointwise conclusion and the final sentence on log-concavity in μ concern separate assertions.",
+          "source_statement": "Kalmykov and Karp, arXiv:1702.03788v1, §3, p. 12, Conjecture 1 and preceding paragraph, extending the coefficient conclusion of Theorem 3 and equation (16) on p. 11."
+        },
+        "dependencies": "The reciprocal uses convergent geometric infinite products from equation (6). The denominator is positive for 0 < q < 1. Equation (16) and the finite Cauchy product specify the coefficient. For the source review, the positive target is stated independently of the later TrureTuring disproof.",
+        "domains": "A real base q in (0,1), a doubly positive sequence of reals on ℕ including index zero, arbitrary real shifts μ, α, β with α and β strictly positive and μ ≥ max(−β,−1), and every natural coefficient degree m.",
+        "evidence": {
+          "audit_sha256": "c3211a6085c8d901a36884513cc2535cfd897973f3ba5d52046942e0116b7650",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fc5c68102f7ccb485e5ba0bf4c764186a1306165351156a08ce13fb2a9107b88"
+        },
+        "nonvacuity": "The constant unit sequence satisfies all four sequence conditions. At q = (99/100)^10, μ = −7/10 and α = β = 7/10, the assumptions hold with equality at the lower bound on μ.",
+        "preparer": "site-publication-91783e9d3862dfe875d8e9bbff8528e714547c8f",
+        "reviewer": "site-review-i13WXWE45S1YBpyVDOFKrDGeE9WB8CS1ZiRpBI_7vPg",
+        "source_sha256": "20b4712f8bcbb12cff73252f39566ea4efbbb05a0a95518cba1ef6b5846b9e17",
+        "target_digest": "bc7812b987b2f559a2c4a1d2703a694e6006152bd420cf3673fc073bdafdd1fd"
+      },
       "source": {
         "authors": [
           "S. I. Kalmykov",
@@ -35,7 +59,7 @@
         "revision": "91783e9d3862dfe875d8e9bbff8528e714547c8f",
         "sha256": "20b4712f8bcbb12cff73252f39566ea4efbbb05a0a95518cba1ef6b5846b9e17"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bc7812b987b2f559a2c4a1d2703a694e6006152bd420cf3673fc073bdafdd1fd"
     }
   }
