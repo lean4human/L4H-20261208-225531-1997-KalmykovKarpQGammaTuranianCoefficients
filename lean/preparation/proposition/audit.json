@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Degree zero and the lower bound for μ are included. At a nonpositive integer t the reciprocal product has a zero factor. The paper allows finite support, so its literal strict inequality at every degree also includes coefficients that vanish structurally.",
+      "clause": "real-q-and-reciprocal",
+      "conclusion": "At each real argument the Lean quotient expresses the reciprocal product used in the manuscript, including its values at the poles.",
+      "definitions": "Taking the reciprocal of (6) places (q^t;q)∞ in the numerator and places (q;q)∞ and (1−q)^(1−t) in the denominator.",
+      "dependencies": "The reciprocal uses convergent geometric infinite products from equation (6). The denominator is positive for 0 < q < 1. Equation (16) and the finite Cauchy product specify the coefficient. For the source review, the positive target is stated independently of the later TrureTuring disproof.",
+      "hypotheses": "The target explicitly quantifies q : ℝ and assumes both 0 < q and q < 1, as in the opening of Theorem 3.",
+      "nonvacuity": "The constant unit sequence satisfies all four sequence conditions. At q = (99/100)^10, μ = −7/10 and α = β = 7/10, the assumptions hold with equality at the lower bound on μ.",
+      "quantifiers": "Every real q with 0 < q < 1 is admitted and the formula takes a real argument t at each use.",
+      "scope_and_credit": "The reciprocal product is from equation (6) on p. 4. Theorem 3 fixes a real base in (0,1).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero and the lower bound for μ are included. At a nonpositive integer t the reciprocal product has a zero factor. The paper allows finite support, so its literal strict inequality at every degree also includes coefficients that vanish structurally.",
+      "clause": "doubly-positive-sequence",
+      "conclusion": "The resulting range of sequences is the PF₂ or doubly positive class used in Theorem 3.",
+      "definitions": "By nonnegativity, having a nonzero value equals having a positive value. No zero between two such values is equivalent to the source condition at an index where the value vanishes.",
+      "dependencies": "The reciprocal uses convergent geometric infinite products from equation (6). The denominator is positive for 0 < q < 1. Equation (16) and the finite Cauchy product specify the coefficient. For the source review, the positive target is stated independently of the later TrureTuring disproof.",
+      "hypotheses": "The target requires a nontrivial, nonnegative and locally log-concave sequence whose support contains all indices between any two of its elements.",
+      "nonvacuity": "The constant unit sequence satisfies all four sequence conditions. At q = (99/100)^10, μ = −7/10 and α = β = 7/10, the assumptions hold with equality at the lower bound on μ.",
+      "quantifiers": "The sequence is arbitrary subject to all four conditions, with log-concavity at every positive natural index.",
+      "scope_and_credit": "Section 2 on p. 3 gives the sequence definition and Theorem 3 on p. 11 applies it to g.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero and the lower bound for μ are included. At a nonpositive integer t the reciprocal product has a zero factor. The paper allows finite support, so its literal strict inequality at every degree also includes coefficients that vanish structurally.",
+      "clause": "generalized-turanian-coefficient",
+      "conclusion": "The frozen coefficient is the first Cauchy product coefficient minus the second, in the order of the source Turánian.",
+      "definitions": "Each product has weight g_k g_(m−k). The first reciprocal factors have shifts μ+α and μ+β, and the second pair has shifts μ and μ+α+β.",
+      "dependencies": "The reciprocal uses convergent geometric infinite products from equation (6). The denominator is positive for 0 < q < 1. Equation (16) and the finite Cauchy product specify the coefficient. For the source review, the positive target is stated independently of the later TrureTuring disproof.",
+      "hypotheses": "For k in the summation range, natural subtraction m−k represents the second Cauchy index without truncation.",
+      "nonvacuity": "The constant unit sequence satisfies all four sequence conditions. At q = (99/100)^10, μ = −7/10 and α = β = 7/10, the assumptions hold with equality at the lower bound on μ.",
+      "quantifiers": "There is one finite sum for each natural m, over all k from zero to m inclusive.",
+      "scope_and_credit": "Theorem 3 defines the Turánian and its proof displays the Cauchy product. Reindexing k ↦ m−k interchanges the factors as needed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero and the lower bound for μ are included. At a nonpositive integer t the reciprocal product has a zero factor. The paper allows finite support, so its literal strict inequality at every degree also includes coefficients that vanish structurally.",
+      "clause": "real-shifts-and-boundary",
+      "conclusion": "The real shift assertion of Conjecture 1 includes the exact boundary at μ = max(−β,−1).",
+      "definitions": "The unshifted parameter has the lower bound max(−β,−1), which uses β exactly as in Theorem 3.",
+      "dependencies": "The reciprocal uses convergent geometric infinite products from equation (6). The denominator is positive for 0 < q < 1. Equation (16) and the finite Cauchy product specify the coefficient. For the source review, the positive target is stated independently of the later TrureTuring disproof.",
+      "hypotheses": "The positivity conditions on α and β and the non-strict lower bound on μ hold for each triple in the universal target.",
+      "nonvacuity": "The constant unit sequence satisfies all four sequence conditions. At q = (99/100)^10, μ = −7/10 and α = β = 7/10, the assumptions hold with equality at the lower bound on μ.",
+      "quantifiers": "The three shift parameters range over the reals, with α and β subject to strict positivity.",
+      "scope_and_credit": "The source paragraph sets aside integrality of α and the α ≤ β + 1 restriction. For the universal coefficient statement, the latter bound may also be imposed up to exchanging α and β. The pointwise conclusion and the final sentence on log-concavity in μ concern separate assertions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero and the lower bound for μ are included. At a nonpositive integer t the reciprocal product has a zero factor. The paper allows finite support, so its literal strict inequality at every degree also includes coefficients that vanish structurally.",
+      "clause": "strict-positivity-at-every-degree",
+      "conclusion": "Every Cauchy coefficient must be strictly positive, which is the literal last clause of Theorem 3 extended by Conjecture 1.",
+      "definitions": "The order predicate 0 < coefficient is strict. The target uses the coefficient formula linked to equation (16).",
+      "dependencies": "The reciprocal uses convergent geometric infinite products from equation (6). The denominator is positive for 0 < q < 1. Equation (16) and the finite Cauchy product specify the coefficient. For the source review, the positive target is stated independently of the later TrureTuring disproof.",
+      "hypotheses": "The conclusion is asserted under the real-base, sequence and real-shift assumptions already quantified above.",
+      "nonvacuity": "The constant unit sequence satisfies all four sequence conditions. At q = (99/100)^10, μ = −7/10 and α = β = 7/10, the assumptions hold with equality at the lower bound on μ.",
+      "quantifiers": "The conclusion applies to all degrees m ∈ ℕ including zero, for each admissible q, g and shift triple.",
+      "scope_and_credit": "Kalmykov and Karp proposed this extension in 2017. The later fixed TrureTuring declaration refutes it with a negative degree-two coefficient for a sequence of full support.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fc5c68102f7ccb485e5ba0bf4c764186a1306165351156a08ce13fb2a9107b88",
+  "repository": "lean4human/L4H-20261208-225531-1997-KalmykovKarpQGammaTuranianCoefficients",
+  "reviewer_operation": "site-review-i13WXWE45S1YBpyVDOFKrDGeE9WB8CS1ZiRpBI_7vPg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five reviewed clauses cover the real q domain, reciprocal product, sequence hypotheses, exact Cauchy coefficient, permitted shifts and strict inequality at every degree. The printed preceding paragraph names both restrictions on α. Exchanging α and β when α > β + 1 preserves the coefficient and makes the original lower bound on μ stronger than the exchanged one. The English and Chinese publication text and actual Lean file express the coefficient clause of Conjecture 1. Original authorship belongs to Kalmykov and Karp, and the later formal refutation has its own credited reference.",
+  "source_digest": "20b4712f8bcbb12cff73252f39566ea4efbbb05a0a95518cba1ef6b5846b9e17",
+  "target_id": "proposition"
+}

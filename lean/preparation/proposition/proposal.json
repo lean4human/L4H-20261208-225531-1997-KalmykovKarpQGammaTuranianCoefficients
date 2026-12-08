@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "R_q(t)=\\frac{(q^t;q)_\\infty}{(q;q)_\\infty(1-q)^{1-t}}.",
+      "id": "real-q-and-reciprocal",
+      "lean_fragment": "(∏' j : ℕ, (1 - q ^ (t + j))) /\n    ((∏' j : ℕ, (1 - q ^ ((j : ℝ) + 1))) * (1 - q) ^ (1 - t))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A doubly positive real sequence is nonnegative and nonzero, satisfies $g_k^2\\ge g_{k-1}g_{k+1}$ for each integer $k\\ge1$, and has no internal zeros",
+      "id": "doubly-positive-sequence",
+      "lean_fragment": "(∃ n, g n ≠ 0) ∧ (∀ n, 0 ≤ g n) ∧\n    (∀ n : ℕ, 1 ≤ n → g (n - 1) * g (n + 1) ≤ g n ^ 2) ∧\n    (∀ a b c, a < b → b < c → g a ≠ 0 → g c ≠ 0 → g b ≠ 0)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\Delta_g(\\alpha,\\beta;x)=g(\\mu+\\alpha;x)g(\\mu+\\beta;x)-g(\\mu;x)g(\\mu+\\alpha+\\beta;x).",
+      "id": "generalized-turanian-coefficient",
+      "lean_fragment": "∑ k ∈ Finset.range (m + 1), g k * g (m - k) *",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The shifts satisfy $\\alpha>0$, $\\beta>0$ and $\\mu\\ge\\max(-\\beta,-1)$.",
+      "id": "real-shifts-and-boundary",
+      "lean_fragment": "∀ μ α β : ℝ, 0 < α → 0 < β → max (-β) (-1) ≤ μ →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "does $\\delta_m>0$ hold for every integer $m\\ge0$?",
+      "id": "strict-positivity-at-every-degree",
+      "lean_fragment": "∀ m : ℕ, 0 < kkQGammaTuranCoeff q g μ α β m",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-91783e9d3862dfe875d8e9bbff8528e714547c8f",
+  "reading": {
+    "en": {
+      "contribution": "The registered statement asks for strict positivity at every Cauchy coefficient of the reciprocal q-gamma Turánian for each admissible doubly positive sequence, base and real shift triple.",
+      "credit": "S. I. Kalmykov and D. B. Karp proposed the conjecture in their 2017 preprint. The degree-two counterexample comes from TrureTuring at e1232e1d7d19b06c360ba2a2ced25cdf56be908e.",
+      "motivation": "The original theorem obtains a coefficient sign criterion for positivity of the generalized Turánian for certain integral shifts. The conjecture asks how far the coefficient conclusion extends to real shifts.",
+      "statement": "For $0<q<1$, let $(a;q)_\\infty=\\prod_{j=0}^{\\infty}(1-aq^j)$ and define the reciprocal $q$-gamma function by\n$$\nR_q(t)=\\frac{(q^t;q)_\\infty}{(q;q)_\\infty(1-q)^{1-t}}.\n$$\nThis gives $R_q(t)=0$ at $t=0,-1,-2,\\ldots$. For a doubly positive sequence $g=(g_n)_{n\\ge0}$, put\n$$\ng(t;x)=\\sum_{n=0}^{\\infty}g_nR_q(t+n)x^n.\n$$\nThe generalized Turánian of this series is\n$$\n\\Delta_g(\\alpha,\\beta;x)=g(\\mu+\\alpha;x)g(\\mu+\\beta;x)-g(\\mu;x)g(\\mu+\\alpha+\\beta;x).\n$$\nIts coefficient of degree $m$ is\n$$\n\\delta_m=\\sum_{k=0}^{m} g_k g_{m-k}\\bigl(\nR_q(\\mu+\\alpha+k)R_q(\\mu+\\beta+m-k)\n-R_q(\\mu+k)R_q(\\mu+\\alpha+\\beta+m-k)\n\\bigr).\n$$\nFor every permitted $q$, sequence $g$, and real parameters $\\mu,\\alpha,\\beta$, does $\\delta_m>0$ hold for every integer $m\\ge0$?",
+      "title": "Kalmykov–Karp Conjecture 1 on positive reciprocal q-gamma Turánian coefficients"
+    },
+    "zh": {
+      "contribution": "题面要求对每个允许的实数底数、双正数列和实数移位参数，倒数 q-伽马图兰式的每个柯西积系数都严格为正。",
+      "credit": "S. I. Kalmykov 与 D. B. Karp 在 2017 年预印本提出猜想。TrureTuring 在固定提交 e1232e1d7d19b06c360ba2a2ced25cdf56be908e 给出二次系数严格为负的反例。",
+      "motivation": "定理 3 在指定的整数移位范围内以系数符号判定广义图兰式为正。猜想考察这一系数结论能否推广到所有正实数移位。",
+      "statement": "对 $0<q<1$，令 $(a;q)_\\infty=\\prod_{j=0}^{\\infty}(1-aq^j)$，并定义倒数 $q$-伽马函数\n$$\nR_q(t)=\\frac{(q^t;q)_\\infty}{(q;q)_\\infty(1-q)^{1-t}}.\n$$\n当 $t=0,-1,-2,\\ldots$ 时，定义给出 $R_q(t)=0$。对双正数列 $g=(g_n)_{n\\ge0}$，令\n$$\ng(t;x)=\\sum_{n=0}^{\\infty}g_nR_q(t+n)x^n.\n$$\n该级数的广义图兰式为\n$$\n\\Delta_g(\\alpha,\\beta;x)=g(\\mu+\\alpha;x)g(\\mu+\\beta;x)-g(\\mu;x)g(\\mu+\\alpha+\\beta;x).\n$$\n其 $m$ 次系数为\n$$\n\\delta_m=\\sum_{k=0}^{m} g_k g_{m-k}\\bigl(\nR_q(\\mu+\\alpha+k)R_q(\\mu+\\beta+m-k)\n-R_q(\\mu+k)R_q(\\mu+\\alpha+\\beta+m-k)\n\\bigr).\n$$\n对所有满足条件的 $q$、数列 $g$ 和实参数 $\\mu,\\alpha,\\beta$，是否对每个整数 $m\\ge0$ 都有 $\\delta_m>0$？",
+      "title": "Kalmykov–Karp 猜想 1 的倒数 q-伽马图兰式系数严格为正命题"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-225531-1997-KalmykovKarpQGammaTuranianCoefficients",
+  "review_scope": {
+    "boundary_cases": "Degree zero and the lower bound for μ are included. At a nonpositive integer t the reciprocal product has a zero factor. The paper allows finite support, so its literal strict inequality at every degree also includes coefficients that vanish structurally.",
+    "correspondence": {
+      "conclusion": "The coefficient of every natural degree of the defined Turánian is strictly positive.",
+      "correspondence": "The three Lean definitions give the source PF₂ condition, reciprocal product and finite Cauchy sum. The final universal proposition binds q, g, μ, α, β and m and preserves the strict sign.",
+      "definitions": "Section 2 gives doubly positive sequences and equation (6). Theorem 3 and equation (16) define the reciprocal q-gamma series and its generalized Turánian.",
+      "hypotheses": "A real base q in (0,1), a doubly positive sequence of reals on ℕ including index zero, arbitrary real shifts μ, α, β with α and β strictly positive and μ ≥ max(−β,−1), and every natural coefficient degree m.",
+      "reviewer": "site-review-i13WXWE45S1YBpyVDOFKrDGeE9WB8CS1ZiRpBI_7vPg",
+      "scope": "The source paragraph sets aside integrality of α and the α ≤ β + 1 restriction. For the universal coefficient statement, the latter bound may also be imposed up to exchanging α and β. The pointwise conclusion and the final sentence on log-concavity in μ concern separate assertions.",
+      "source_statement": "Kalmykov and Karp, arXiv:1702.03788v1, §3, p. 12, Conjecture 1 and preceding paragraph, extending the coefficient conclusion of Theorem 3 and equation (16) on p. 11."
+    },
+    "dependencies": "The reciprocal uses convergent geometric infinite products from equation (6). The denominator is positive for 0 < q < 1. Equation (16) and the finite Cauchy product specify the coefficient. For the source review, the positive target is stated independently of the later TrureTuring disproof.",
+    "domains": "A real base q in (0,1), a doubly positive sequence of reals on ℕ including index zero, arbitrary real shifts μ, α, β with α and β strictly positive and μ ≥ max(−β,−1), and every natural coefficient degree m.",
+    "nonvacuity": "The constant unit sequence satisfies all four sequence conditions. At q = (99/100)^10, μ = −7/10 and α = β = 7/10, the assumptions hold with equality at the lower bound on μ.",
+    "preparer": "site-publication-91783e9d3862dfe875d8e9bbff8528e714547c8f",
+    "reviewer": "site-review-i13WXWE45S1YBpyVDOFKrDGeE9WB8CS1ZiRpBI_7vPg",
+    "source_sha256": "20b4712f8bcbb12cff73252f39566ea4efbbb05a0a95518cba1ef6b5846b9e17",
+    "target_digest": "bc7812b987b2f559a2c4a1d2703a694e6006152bd420cf3673fc073bdafdd1fd"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "S. I. Kalmykov",
+      "D. B. Karp"
+    ],
+    "locator": "§3, p. 12, Conjecture 1 and its preceding paragraph. The last sentence of Theorem 3 on p. 11 states the coefficient conclusion being extended. 第 3 节第 12 页，猜想 1 及其前一段。被推广的系数结论见第 11 页定理 3 最后一句。",
+    "path": "README.md",
+    "prior_credit": "Kalmykov and Karp posed the extension in the 2017 preprint. TrureTuring's D5.S3.Analytic.QGammaTuran.Result.result at the fixed revision supplies a subsequent formal refutation with the constant unit sequence and a strictly negative degree-two coefficient.",
+    "revision": "91783e9d3862dfe875d8e9bbff8528e714547c8f",
+    "sha256": "20b4712f8bcbb12cff73252f39566ea4efbbb05a0a95518cba1ef6b5846b9e17"
+  },
+  "source_digest": "20b4712f8bcbb12cff73252f39566ea4efbbb05a0a95518cba1ef6b5846b9e17",
+  "sources": {
+    "README.md": {
+      "sha256": "20b4712f8bcbb12cff73252f39566ea4efbbb05a0a95518cba1ef6b5846b9e17"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.SpecialFunctions.Log.Summable\nimport Mathlib.Analysis.SpecialFunctions.Pow.Real\n\nopen scoped BigOperators\n\n/-- The doubly positive sequences in §2 of the paper. -/\ndef kkQGammaAdmissible (g : ℕ → ℝ) : Prop :=\n  (∃ n, g n ≠ 0) ∧ (∀ n, 0 ≤ g n) ∧\n    (∀ n : ℕ, 1 ≤ n → g (n - 1) * g (n + 1) ≤ g n ^ 2) ∧\n    (∀ a b c, a < b → b < c → g a ≠ 0 → g c ≠ 0 → g b ≠ 0)\n\n/-- The reciprocal of equation (6), including its extension by zero at the poles. -/\nnoncomputable def kkReciprocalQGamma (q t : ℝ) : ℝ :=\n  (∏' j : ℕ, (1 - q ^ (t + j))) /\n    ((∏' j : ℕ, (1 - q ^ ((j : ℝ) + 1))) * (1 - q) ^ (1 - t))\n\n/-- The degree-m Cauchy coefficient of the generalized Turánian of equation (16). -/\nnoncomputable def kkQGammaTuranCoeff (q : ℝ) (g : ℕ → ℝ) (μ α β : ℝ) (m : ℕ) : ℝ :=\n  ∑ k ∈ Finset.range (m + 1), g k * g (m - k) *\n    (kkReciprocalQGamma q ((k : ℝ) + μ + α) *\n      kkReciprocalQGamma q (((m - k : ℕ) : ℝ) + μ + β) -\n      kkReciprocalQGamma q ((k : ℝ) + μ) *\n        kkReciprocalQGamma q (((m - k : ℕ) : ℝ) + μ + α + β))\n\n/-- The coefficient-positivity clause of Conjecture 1 for real shifts. -/\ndef wishpool_target_prop : Prop :=\n  ∀ q : ℝ, 0 < q → q < 1 → ∀ g : ℕ → ℝ, kkQGammaAdmissible g →\n    ∀ μ α β : ℝ, 0 < α → 0 < β → max (-β) (-1) ≤ μ →\n      ∀ m : ℕ, 0 < kkQGammaTuranCoeff q g μ α β m\n",
+    "state": "preparing",
+    "target_digest": "bc7812b987b2f559a2c4a1d2703a694e6006152bd420cf3673fc073bdafdd1fd"
+  },
+  "target_id": "proposition"
+}
